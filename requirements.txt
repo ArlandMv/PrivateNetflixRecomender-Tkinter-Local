@@ -1,0 +1,2 @@
+pandas
+# numpy is pulled in automatically by pandas
